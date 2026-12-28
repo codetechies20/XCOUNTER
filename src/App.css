@@ -1,0 +1,87 @@
+.counter-page {
+  align-items: center;
+  background: #f4f6f9;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.counter-panel {
+  background: #fff;
+  border: 1px solid #e4e8ee;
+  border-radius: 12px;
+  box-shadow: 0 8px 26px rgba(27, 39, 54, 0.1);
+  max-width: 440px;
+  padding: 36px;
+  text-align: center;
+  width: 100%;
+}
+
+.counter-panel h1 {
+  color: #202b3b;
+  font-size: 30px;
+  margin: 0 0 24px;
+}
+
+.count-display {
+  color: #29364a;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 26px;
+}
+
+.counter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.counter-actions button {
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  min-width: 132px;
+  padding: 11px 18px;
+  transition:
+    filter 120ms ease,
+    transform 120ms ease;
+}
+
+.counter-actions button:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.counter-actions button:focus-visible {
+  outline: 3px solid #8bb9ff;
+  outline-offset: 3px;
+}
+
+.increment-button {
+  background: #2f9e57;
+}
+
+.decrement-button {
+  background: #d84a4a;
+}
+
+@media (max-width: 420px) {
+  .counter-panel {
+    padding: 28px 20px;
+  }
+
+  .counter-actions {
+    flex-direction: column;
+  }
+
+  .counter-actions button {
+    width: 100%;
+  }
+}

@@ -1,16 +1,32 @@
-# React + Vite
+# Counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React counter that starts at zero and supports positive and negative
+values.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+Vite serves the app at `http://localhost:3000`, matching the Crio assessment
+URL.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Implementation and logic
 
-## Expanding the ESLint configuration
+- `src/App.jsx` stores the count in React state, initialized to `0`.
+- The `Increment` and `Decrement` buttons use functional state updates to add
+  or subtract one without imposing a lower bound.
+- The displayed text is exactly `Count: value`; the live region also announces
+  changes to assistive technology.
+- `src/App.css` styles a compact, responsive counter panel.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Validation
+
+Run `npm run lint` and `npm run build`. The Crio assessment can be run with
+`./run_assessment.sh` when the assessment script and its `assessment` folder
+are available in the project.
+
+After deployment, create `submit.txt` in this project folder with only the
+deployed URL on its single line, then run the provided assessment script.
